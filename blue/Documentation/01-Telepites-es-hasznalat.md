@@ -4,17 +4,19 @@ Ez a jelenlegi Windows és macOS beépített skines csomagok útmutatója. A kor
 
 ## Frissítés előtt
 
-Zárd be a DAW-ot. A Blue és az eredeti Silver-K pluginazonosítója azonos: a korábbi teljes példányt mentsd a host keresési útvonalain kívülre, majd a teljes bundle-t cseréld. Ne maradjon több azonos példány beolvasott mappákban. Az automatikus telepítés nem része a ZIP-nek.
+Zárd be a DAW-ot. A Silver-K Blue saját pluginazonosítóval rendelkezik. Ha korábbi közös azonosítójú Blue builddel készült projektet használsz, őrizd meg a hozzá tartozó plugint.
 
-## Platformok
+Az [1.0.1 kiadás](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.1) Windows EXE és macOS PKG telepítőt is kínál. Windows alatt a VST3 és a Standalone, macOS alatt az AU, a VST3 és a Standalone külön választható. A telepítési és eltávolítási útvonalakat a [részletes útmutató](../../doc/INSTALL.md) írja le.
+
+## Hordozható ZIP-ek kézi telepítése
 
 | Platform | Csomagbeli termék | Hely |
 | --- | --- | --- |
-| Windows x64 | Plugins/VST3/Silver-K.vst3 | C:\\Program Files\\Common Files\\VST3\\ |
-| Windows x64 | Standalone/Silver-K.exe | Állandó mappából indítható |
-| macOS | Plugins/VST3/Silver-K.vst3 | ~/Library/Audio/Plug-Ins/VST3/ |
-| macOS | Plugins/AU/Silver-K.component | ~/Library/Audio/Plug-Ins/Components/ |
-| macOS | Standalone/Silver-K.app | Applications vagy más állandó hely |
+| Windows x64 | Plugins/VST3/Silver-K Blue.vst3 | C:\\Program Files\\Common Files\\VST3\\ |
+| Windows x64 | Standalone/Silver-K Blue.exe | Állandó mappából indítható |
+| macOS | Plugins/VST3/Silver-K Blue.vst3 | ~/Library/Audio/Plug-Ins/VST3/ |
+| macOS | Plugins/AU/Silver-K Blue.component | ~/Library/Audio/Plug-Ins/Components/ |
+| macOS | Standalone/Silver-K Blue.app | Applications vagy más állandó hely |
 
 64 bites host kell. A macOS Universal 2 arm64 és x86_64 kódot tartalmaz, minimumcélja macOS 12.0; ez nem minden fizikai Intel gépen végzett próba. A macOS build ad hoc aláírt és nem notarizált; a Windows build nincs tanúsítvánnyal aláírva. Hiányzó Windows Visual C++ futtatókörnyezet külön telepítendő.
 
@@ -32,7 +34,7 @@ A Setup oldalon saját kompatibilis firmware-t válassz. K-Station saját firmwa
 
 Standalone esetén válassz hangkimenetet és MIDI-bemenetet; DAW-ban engedélyezd a sávmonitorozást. Bővebben: [User guide](../../doc/USER_GUIDE.md).
 
-A jelenlegi kiadások és ellenőrzési korlátok a [főoldalon](../../README.hu.md) és a [kiadási jelentésben](10-Elso-beepitett-kiadas.md) találhatók. A ROM nélküli teszt nem helyettesíti a saját firmware-rel végzett DAW-os hangpróbát.
+A jelenlegi kiadások és ellenőrzési korlátok a [főoldalon](../../README.hu.md) és a [publikálási útmutatóban](../../doc/PUBLICATION.md) találhatók. A ROM nélküli teszt nem helyettesíti a saját firmware-rel végzett DAW-os hangpróbát.
 
 ## Mappák és fájlok
 

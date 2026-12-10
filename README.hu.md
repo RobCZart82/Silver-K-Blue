@@ -8,10 +8,10 @@ A [temaniak/Silver-K](https://github.com/temaniak/Silver-K) nem hivatalos, sajá
 
 | Platform | Formátumok | Letöltés |
 | --- | --- | --- |
-| Windows x64 | VST3, Standalone | [1.0.0 letöltése](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.0) |
-| macOS Universal 2 | AU, VST3, Standalone; arm64 + x86_64 | [1.0.0 letöltése](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.0) |
+| Windows x64 | VST3, Standalone | [1.0.1 letöltése](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.1) |
+| macOS Universal 2 | AU, VST3, Standalone; arm64 + x86_64 | [1.0.1 letöltése](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.1) |
 
-Az első közös kiadás, [1.0.0](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.0), 2026-11-07-én jelent meg, forrása `5adc19eccddc38335b7652be599766823a6d684c`. Windows/macOS ZIP-csomagokat, forrást és SHA-256 ellenőrzőösszegeket tartalmaz. Az 1.0.1 fejlesztés alatt áll, hibajavításokkal és választható összetevős telepítőkkel. A main és a CI-csomagok a kiadottnál újabb módosításokat is tartalmazhatnak.
+**[1.0.1](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.1)** választható összetevős Windows EXE és macOS PKG telepítőket, hordozható ZIP-eket, forrást és SHA-256 ellenőrzőösszegeket tartalmaz.
 
 ## Telepítés és használat
 

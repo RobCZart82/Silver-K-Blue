@@ -1,8 +1,12 @@
 # Silver-K Blue — fejlesztési terv és munkanapló
 
-Utolsó frissítés: **2026-11-14**
+Utolsó frissítés: **2026-12-10**
 
-## Aktuális állapot — 2026-11-14
+## 2026-12-10 — 1.0.1 publikálva
+
+Az [1.0.1 kiadás](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.1) a `83e547d` commitból jelent meg. A [publikálási futás](https://github.com/RobCZart82/Silver-K-Blue/actions/runs/48632942587) sikeres és mind a nyolc fájl elérhető. A korábbi kézi visszajelzések tesztlefedettsége a dátumozott bejegyzésekben szerepel.
+
+## Történeti állapot — 2026-11-14
 
 Main: `3a2dc034fd5e4f4e85d5cb4ef3d443806e66b8c3` (#84 beolvadt); nincs nyitott fejlesztési PR. A Windows, macOS és web platformworkflow, benne a két platform natív jobja is PASS ezen a commiton: [Windows](https://github.com/RobCZart82/Silver-K-Blue/actions/runs/43411611683), [macOS](https://github.com/RobCZart82/Silver-K-Blue/actions/runs/43411611544), [web](https://github.com/RobCZart82/Silver-K-Blue/actions/runs/43411611608).
 

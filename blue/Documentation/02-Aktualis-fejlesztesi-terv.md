@@ -22,7 +22,7 @@ Az eredeti 1.0.1 terv main-alapja `1ecd7cb` (#80) volt; azon a #75/#78/#79 audit
 
 A telepítők minden kiválasztott termékébe beépítve kerül a Standard és Retina skin, a Legacy elérhetőségével. Külön Blue termékazonosítók, meglévő GUI és projektkompatibilitás megőrzendő. Saját firmware és gyári hangadat nem kerül a telepítőkbe. A Windows telepítő nem törölheti a felhasználói app-adat mappát. A macOS PKG jelenleg aláíratlan; a benne levő appok helyi teszteléshez ad hoc aláírásúak, a csomag nem notarizált. Az aláírási tanúsítványok és a macOS notarizálás lehetősége felmérendő; a tényleges aláírási állapot szerepeljen a kiadási leírásban. A Windows technológia Inno Setup 6; a macOS választás a natív Installer `pkgbuild`/`productbuild` eszközök.
 
-Egyszerre egy fejlesztési PR. A beolvasztást a legfrissebb commit sikeres Windows/macOS/web ellenőrzései és a feloldott review-szálak kapuzzák. Az 1.0.1 elfogadásához a telepítőkből végzett kézi próba és a privát firmware-t igénylő Prefetch/Offline PCM-próba is szükséges. A jelenlegi publikus kiadás 1.0.0; a 1.0.1 publikálása nem történt meg.
+Az [1.0.1 megjelent](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.1) 2026-12-10-én a `83e547d` commitból. Egyszerre egy fejlesztési PR nyitható. Beolvasztás előtt a legfrissebb commit Windows/macOS/web ellenőrzései legyenek sikeresek és a review-szálak legyenek feloldva.
 
 ## 2026-11-26 — Elfogadott upstream 0.8.5b átvételi ütemterv
 
@@ -30,7 +30,7 @@ Forrás: [Silver-K 0.8b](https://github.com/temaniak/Silver-K/releases/tag/v0.8b
 
 | Célverzió / azonosító | Prioritás | Feladat | Elfogadás |
 |---|---|---|---|
-| 1.0.1 | Kiadási kapu | Meglévő hibajavítások és EXE/PKG lezárása | A 83e547d main Windows/macOS/web CI és [csomagellenőrzése](https://github.com/RobCZart82/Silver-K-Blue/actions/runs/45217794115) PASS. A kézi telepítő- és pluginpróba pozitív; a fennmaradó részletes elfogadás és publikálás még nyitott. |
+| 1.0.1 | Kiadva | Hibajavítások és EXE/PKG | [Publikus kiadás](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.1), forrás `83e547d`. |
 | 1.0.2 — UP085-01 | P1 | Arpeggiátor Host mód: élő MIDI DAW Stop mellett, BPM fallback, Play rácshoz igazítás, Key Sync első lépés | K és KS, Stop/Play, rácspont és Key Sync, eltérő blokkméretek; meglévő motorokkal reprodukált regresszió |
 | 1.0.2 — UP085-02 | P1 | MIDI-csatornák és preset paraméter-visszajelzés | Bejövő csatorna megőrzése, KS Performance aktív part, eltérő csatornás preset, host automation, Standalone; meglévő Setup és projektkompatibilitás megtartása |
 | 1.0.2 — UP085-03 | P1 | Preset Browser Rescan, zárolt cache, kézzel csatolt könyvtárak | Hozzáadott/törölt forrás és bank, manuális könyvtár, zárolt cache; saját tagok és kedvencek megőrzése |
@@ -43,7 +43,7 @@ Forrás: [Silver-K 0.8b](https://github.com/temaniak/Silver-K/releases/tag/v0.8b
 | Későbbi — LINUX-01 | Halasztott | Linux x64 VST3/Standalone elővizsgálata | A lentebb rögzített platformterv szerint; LV2 külön döntés |
 | Későbbi — UP085-10 | Halasztott | KS Drum Sequencer és Drum Edit bővítés | Új funkció és felületi illesztés külön egyeztetése; KS+ preset és időzítési kompatibilitás |
 
-**Megvalósítási sorrend:** 1.0.1 lezárása; UP085-01–05 kódszintű eltéréseinek feltárása, reprodukció és célzott javítása egyenként; UP085-06–09 elővizsgálata és integrációja; Linux és Drum Sequencer később. A 0.8b új architektúrájához kötött javításokat a Blue meglévő vezérlőihez kell adaptálni. A teljes upstream merge és SoulTrain grafikai átvétele nem része ennek a tervnek. Standard/Retina/Legacy elrendezés, Blue azonosítók, saját adatútvonalak és a telepítők megőrzendők. Egyidejűleg egy fejlesztési PR; minden lépcsőn helyi célzott ellenőrzés, Windows/macOS/web kötelező CI, napló és forráscommit, majd zöld állapotban main integráció.
+**Megvalósítási sorrend:** A megjelent 1.0.1 után UP085-01–05 kódszintű eltéréseinek feltárása, reprodukció és célzott javítása egyenként; UP085-06–09 elővizsgálata és integrációja; Linux és Drum Sequencer később. A 0.8b új architektúrájához kötött javításokat a Blue meglévő vezérlőihez kell adaptálni. A teljes upstream merge és SoulTrain grafikai átvétele nem része ennek a tervnek. Standard/Retina/Legacy elrendezés, Blue azonosítók, saját adatútvonalak és a telepítők megőrzendők. Egyidejűleg egy fejlesztési PR; minden lépcsőn helyi célzott ellenőrzés, Windows/macOS/web kötelező CI, napló és forráscommit, majd zöld állapotban main integráció.
 
 ## Halasztott terv — Linux támogatás
 

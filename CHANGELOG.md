@@ -1,6 +1,6 @@
 # Silver-K Blue changes
 
-## 1.0.1 — Unreleased
+## 1.0.1 — 2026-12-10
 
 - Add release verification without publication, a read-only Actions workflow and a preserved JSON inventory report.
 
@@ -12,7 +12,7 @@
 - Preserve manual upstream proposal commits even underneath later bot commits (#75).
 - Verify remote lightweight/annotated release tags against the package source commit (#77).
 - Correct build commands to compile all selected test executables and update release documentation.
-- Planned work and acceptance gates, including Windows EXE and macOS PKG installers, are tracked in [the development plan](blue/Documentation/02-Aktualis-fejlesztesi-terv.md). Installers are still under development.
+- [Release and downloads](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.1). Source commit `83e547d86bae7f17c851928006a9032c434e0df3`.
 
 ## 1.0.0 — 2026-11-07
 
