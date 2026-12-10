@@ -1,6 +1,6 @@
 # Release publication
 
-Current published release is [1.0.0](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.0), published on 7 November 2026 from source commit `5adc19eccddc38335b7652be599766823a6d684c`. Version 1.0.1 is under development. Task IDs and acceptance gates are in the [development plan](../blue/Documentation/02-Aktualis-fejlesztesi-terv.md).
+The [1.0.1 release](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blue-v1.0.1) was published on 10 December 2026 from source commit `83e547d86bae7f17c851928006a9032c434e0df3`.
 
 ## Acceptance before publication
 
