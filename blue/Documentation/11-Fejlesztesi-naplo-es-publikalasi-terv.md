@@ -1,6 +1,6 @@
 # Silver-K Blue — fejlesztési terv és munkanapló
 
-Utolsó frissítés: **2026-11-14**
+Utolsó frissítés: **2026-12-10**
 
 ## 2026-12-10 — 1.0.1 publikálva
 

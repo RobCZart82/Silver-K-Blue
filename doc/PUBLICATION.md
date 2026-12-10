@@ -7,7 +7,7 @@ The [1.0.1 release](https://github.com/RobCZart82/Silver-K-Blue/releases/tag/blu
 1. Complete the agreed version scope and update CHANGELOG.md and blue/Release-notes.md for the actual candidate. Record provenance and test limitations accurately.
 2. Require successful Windows, macOS and web checks on the latest PR commit, resolved review conversations and a mergeable PR. Merge through the protected main workflow.
 3. Select successful main Windows and macOS platform runs from exactly the same source commit. Record their run IDs and verify all intended fixes are included in that commit.
-4. Test the actual candidate downloads with user-supplied firmware. For 1.0.1, test each selectable installer component, upgrade and removal, preservation of user data, plugin discovery and Standalone startup. Installer packaging is an open development task until these gates pass.
+4. Test the actual candidate downloads with user-supplied firmware. For installer releases, test each selectable installer component, upgrade and removal, preservation of user data, plugin discovery and Standalone startup. Installer packaging is an open development task until these gates pass.
 5. Verify package provenance, complete asset inventories, checksums and the actual signing/notarization status. Retain artwork/source provenance review in [PROVENANCE.md](../blue/Artwork/PROVENANCE.md).
 6. Dispatch the main-branch Publish unified Silver-K Blue release workflow with a new numeric version, both main run IDs and the reviewed Markdown notes path.
 
