@@ -1,6 +1,12 @@
 # Silver-K Blue — fejlesztési terv és munkanapló
 
-Utolsó frissítés: **2026-12-10**
+Utolsó frissítés: **2026-12-23**
+
+## 2026-12-23 — Az 1.0.2 ellenőrzési tervének elfogadása
+
+A Blue `9a6bc43` és az eredeti Silver-K `1b28443` alapján pontosítottuk az [1.0.2 próbáit](02-Aktualis-fejlesztesi-terv.md). A sorrend Host Clock, MIDI-csatornák, presetforrások, transport, majd egérkezelés. A natív motorok összehasonlítása az 1.1.0 elővizsgálata marad.
+
+A [Blue Rescan](https://github.com/RobCZart82/Silver-K-Blue/blob/9a6bc43/source/novation/silverK/plugin/silverLibrary.cpp#L109-L124) csak az engedélyezett forrásokat frissíti. Az [eredeti javítás](https://github.com/temaniak/Silver-K/commit/affc0f0) a kikapcsolt forrásokat is újraolvassa. Az UP085-03 próbája ellenőrzi, hogy ez a különbség okoz-e elavult banklistát a Blue-ban. A mostani változás csak dokumentáció. A futásidejű reprodukció és az öt javítás elfogadása még hátravan.
 
 ## 2026-12-10 — 1.0.1 publikálva
 
