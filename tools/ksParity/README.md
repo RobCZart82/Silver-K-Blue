@@ -56,3 +56,17 @@ and buffering path, but there is one DSP frame per host frame.
 The native-rate Device case also accepts two optional positional arguments,
 `ON_DELAY OFF_DELAY`, each a decimal frame count from 0 to 4096. Pass both
 or omit both. Equal offsets shift the passage while keeping note duration.
+
+## Compare completed Board captures
+
+Run from the repository root with Python 3 and two different private output
+prefixes (omit the extensions). Use successful runs with the same scenario,
+inputs and timing. Device-only captures are outside this comparison.
+
+    python3 tools/ksParity/compare_board.py /private/path/reference /private/path/candidate
+
+The command compares .pcm, .state, .flash and .midi byte for byte without
+writing files. Exit 0 means equal, 1 means different, 2 means invalid inputs
+or a read error. Empty MIDI on both sides does not test MIDI transmission.
+The comparison cannot establish that both runs finished or used the same inputs.
+Keep the captures outside the repository.

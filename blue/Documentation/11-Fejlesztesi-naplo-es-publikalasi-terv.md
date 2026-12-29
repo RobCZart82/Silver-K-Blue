@@ -1067,3 +1067,11 @@ A [publikálás nélküli csomagellenőrzés](https://github.com/RobCZart82/Silv
 ## 2026-11-26 — Upstream 0.8.5b átvételi terv elfogadása
 
 Az upstream 0.8b és 0.8.5b megjelent. A 9079f67–1b28443 összehasonlítás 530 fájl változása, a karbantartási javítások az affc0f0 commitban találhatók. A felhasználó elfogadta a verziósorrendet: 1.0.1 lezárása, 1.0.2 célzott arp/MIDI/preset/transport/vezérlőhibák, 1.1.0 natív motor és KS/preset fejlesztések, később Linux és Drum Sequencer. Az egyedi feladatok és elfogadási feltételek az [aktuális fejlesztési tervben](02-Aktualis-fejlesztesi-terv.md) UP085-01–10 alatt szerepelnek. Ez a naplóbejegyzés a jóváhagyott tervet rögzíti, kódátvétel és kiadási verzióváltás még nem történt.
+
+## 2026-12-10 — Helyi fejlesztői ellenőrzések
+
+A parancsokat a tároló gyökeréből futtasd. Egyik ellenőrzés sem írja át a skineket vagy a mérési fájlokat.
+
+- A `python3 tools/check_blue_faders.py` a mesterképből memóriában újra előállítja a Standard (40×22) és Retina 4K (160×88) üveg fader grafikáját, és az összes RGBA értéket összeveti a tárolt képekkel. A Legacy grafikát nem vizsgálja. Külön virtuális környezetben telepítsd a tesztelt verziót a `python3 -m pip install Pillow==11.3.0` paranccsal.
+- A [KS Board összehasonlító](../../tools/ksParity/README.md#compare-completed-board-captures) két befejezett mérés négy kimenetét ellenőrzi. A helyi mintákban a PCM, állapot és Flash egyezett. A két üres MIDI-kimenetből az adatküldés helyessége nem állapítható meg.
+- Tesztek futtatása a `python3 tools/test_blue_helpers.py` paranccsal. Pillow nélkül a két grafikai teszt kimarad. A KS-tesztek mesterséges adatokat használnak.
